@@ -1,14 +1,12 @@
 
-## 🚀 Development Roadmap
-
 Cloud-Native TaskFlow is developed incrementally, with a focus on working features, automation, security, and operational reliability.
 
-| Phase | Scope | Status |
+| **Phase** | **Scope** | **Status** |
 |---|---|---|
 | 1 | User Service, PostgreSQL and database migrations | Completed |
 | 2 | Docker containerization and Docker Compose | Completed |
 | 3 | Automated unit and controller tests | Completed |
-| 4 | Kubernetes deployment and configuration | Planned |
+| 4 | Kubernetes deployment and configuration | In Progress |
 | 5 | Project Service and Task Service | Planned |
 | 6 | API Gateway and application security | Planned |
 | 7 | Angular Workspace | Planned |
@@ -31,8 +29,7 @@ Implemented capabilities:
 - Request validation and DTOs.
 - Centralized exception handling.
 - Duplicate email and user-not-found handling.
-- Automated unit and controller tests.
-- 18 automated tests passing.
+- 18 automated tests passing (9 service tests, 8 controller tests, 1 application context test).
 - Multi-stage Docker build.
 - Non-root container execution.
 - Docker Compose orchestration.
@@ -42,9 +39,9 @@ Implemented capabilities:
 
 ### Current Development Focus
 
-The next milestone is to deploy the User Service to a local Kubernetes cluster.
+The current milestone is setting up a local Kubernetes environment and preparing the User Service for deployment.
 
-Planned work includes:
+Planned Kubernetes work:
 
 - Kubernetes Namespace, ConfigMap and Secret.
 - Deployment and Service manifests.
